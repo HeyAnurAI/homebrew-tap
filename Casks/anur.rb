@@ -15,7 +15,7 @@ cask "anur" do
   # Anur updates itself; brew upgrade leaves it alone unless given --greedy.
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Anur.app"
 
