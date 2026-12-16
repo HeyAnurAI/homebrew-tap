@@ -1,6 +1,6 @@
 cask "anur" do
-  version "0.1.144"
-  sha256 "855b59cfb44b110d7df7e4618a89e2fb5749deb6a3e405b758322258a98b4f58"
+  version "0.1.145"
+  sha256 "b140c60e7a05e2f5673c66493796a3292c69bdedba3b329d1a888e402cd94408"
 
   url "https://apps.heyanur.ai/Anur-#{version}-arm64.dmg"
   name "Anur"
