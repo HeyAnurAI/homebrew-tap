@@ -1,7 +1,7 @@
-# HiAnur Homebrew tap
+# HeyAnurAI Homebrew tap
 
 ```bash
-brew install hianur/tap/anur
+brew install heyanurai/tap/anur
 ```
 
 Installs [Anur](https://heyanur.ai) for Macs with Apple silicon, macOS 13 or later. Anur updates itself after that.
